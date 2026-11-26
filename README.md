@@ -16,6 +16,10 @@ Requires Node.js 22. Install with `npm ci`, run `npm run dev`, and create a vali
 
 The source of the visual reference is documented in `docs/asset-provenance.md`. The CGTrader model itself is not included.
 
+## Dragonbane sheet
+
+`/dragonbane/` is a separate Vite entry with a character creator and play sheet; see `docs/dragonbane-sheet.md`.
+
 ## Release
 
 `dist/` is the public static build. `.openai/hosting.json` identifies the registered Sites project. No backend or environment secrets are required. Root hosting is also compatible with GitHub Pages when publishing the build directory through a Pages workflow; do not publish the unbuilt source root.
